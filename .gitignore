@@ -1,0 +1,14 @@
+.local/
+*.db*
+*.sqlite*
+.env*
+*.log
+*.pyc
+__pycache__/
+.venv/
+.idea/
+.vscode/
+*.docx
+*.pdf
+.DS_Store
+Thumbs.db

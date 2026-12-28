@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Why is Kafka consumer lag rising on the orders topic while producers keep publishing?",
+    "expected": "RB-101"
+  },
+  {
+    "question": "The fulfillment dashboard is behind and the orders consumer group shows repeated rebalances. Which partitions should I check?",
+    "expected": "RB-101"
+  },
+  {
+    "question": "How do I tell if duplicate payment webhooks caused multiple captures for one checkout?",
+    "expected": "RB-102"
+  },
+  {
+    "question": "The same payment event ID appears in several webhook deliveries after an acknowledgement timeout. What should I check?",
+    "expected": "RB-102"
+  },
+  {
+    "question": "Why does Redis still show the old price after a product catalog update?",
+    "expected": "RB-103"
+  },
+  {
+    "question": "The storefront has stale stock for a SKU even though the catalog version changed. Where should I look?",
+    "expected": "RB-103"
+  },
+  {
+    "question": "What should I inspect when the database connection pool hits its limit and requests time out?",
+    "expected": "RB-104"
+  },
+  {
+    "question": "Queries are fast but pool acquisition timeouts are increasing. How can I check for long-running transactions?",
+    "expected": "RB-104"
+  },
+  {
+    "question": "What should I check when clients report an expired TLS certificate?",
+    "expected": "RB-105"
+  },
+  {
+    "question": "Only one region has TLS handshake failures. How can I compare certificate serial numbers across regions?",
+    "expected": "RB-105"
+  },
+  {
+    "question": "Why are order confirmation emails delayed when the orders are already confirmed?",
+    "expected": "RB-106"
+  },
+  {
+    "question": "The oldest email in the notification queue keeps getting older. Could provider throttling be causing retries?",
+    "expected": "RB-106"
+  },
+  {
+    "question": "How do I request parental leave?",
+    "expected": null
+  },
+  {
+    "question": "Can you recommend a beginner piano lesson?",
+    "expected": null
+  },
+  {
+    "question": "Which spices go well with roasted carrots?",
+    "expected": null
+  },
+  {
+    "question": "What is the capital of Argentina?",
+    "expected": null
+  },
+  {
+    "question": "How can I improve my tennis serve?",
+    "expected": null
+  },
+  {
+    "question": "When should I plant tulip bulbs?",
+    "expected": null
+  }
+]
